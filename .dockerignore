@@ -1,0 +1,10 @@
+Dockerfile
+.dockerignore
+.gitignore
+*.pyc
+__pycache__/
+*.sqlite3
+*.md
+.env
+README.md
+.git/

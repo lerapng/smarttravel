@@ -1,0 +1,50 @@
+/* SmartTravel custom styles */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#mainContent {
+    flex: 1;
+}
+
+.service-card {
+    transition: transform 0.15s;
+}
+.service-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+}
+
+.badge-new        { background-color: #0d6efd; }
+.badge-confirmed  { background-color: #198754; }
+.badge-paid       { background-color: #6f42c1; }
+.badge-cancelled  { background-color: #dc3545; }
+.badge-completed  { background-color: #6c757d; }
+
+.filter-panel {
+    background: #f8f9fa;
+    border-radius: .5rem;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.cart-badge {
+    position: relative;
+    top: -2px;
+}
+
+.rating-star {
+    cursor: pointer;
+    font-size: 1.3rem;
+    color: #ddd;
+}
+.rating-star.active {
+    color: #ffc107;
+}
+
+.table th {
+    white-space: nowrap;
+}
